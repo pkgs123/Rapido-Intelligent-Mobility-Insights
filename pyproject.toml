@@ -1,0 +1,20 @@
+[project]
+name = "rapido-intelligent-mobility"
+version = "0.1.0"
+description = "Ride patterns, cancellations and fare forecasting"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "scikit-learn>=1.5",
+  "matplotlib>=3.8",
+  "seaborn>=0.13",
+  "joblib>=1.4",
+  "streamlit>=1.38",
+  "plotly>=5.24",
+  "openpyxl>=3.1"
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,130 @@
+{
+  "ride_outcome": {
+    "accuracy": 0.6235,
+    "f1_weighted": 0.6519825839317949,
+    "confusion_matrix": [
+      [2919, 880, 858],
+      [2992, 8461, 2216],
+      [212, 372, 1090]
+    ],
+    "labels": ["Cancelled", "Completed", "Incomplete"],
+    "classification_report": {
+      "Cancelled": {
+        "precision": 0.4767270945614895,
+        "recall": 0.6267983680480996,
+        "f1-score": 0.5415584415584416,
+        "support": 4657.0
+      },
+      "Completed": {
+        "precision": 0.8711005868423762,
+        "recall": 0.6189918794352184,
+        "f1-score": 0.7237191001625182,
+        "support": 13669.0
+      },
+      "Incomplete": {
+        "precision": 0.2617675312199808,
+        "recall": 0.6511350059737157,
+        "f1-score": 0.37341555327166837,
+        "support": 1674.0
+      },
+      "accuracy": 0.6235,
+      "macro avg": {
+        "precision": 0.5365317375412821,
+        "recall": 0.6323084178190111,
+        "f1-score": 0.5462310316642094,
+        "support": 20000.0
+      },
+      "weighted avg": {
+        "precision": 0.7282695424091772,
+        "recall": 0.6235,
+        "f1-score": 0.6519825839317949,
+        "support": 20000.0
+      }
+    },
+    "best_params": {}
+  },
+  "customer_cancellation": {
+    "accuracy": 1.0,
+    "f1_weighted": 1.0,
+    "confusion_matrix": [
+      [931, 0],
+      [0, 1069]
+    ],
+    "labels": ["0", "1"],
+    "classification_report": {
+      "0": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 931.0
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1069.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2000.0
+      }
+    },
+    "best_params": {},
+    "roc_auc": 1.0
+  },
+  "driver_delay": {
+    "accuracy": 1.0,
+    "f1_weighted": 1.0,
+    "confusion_matrix": [
+      [869, 0],
+      [0, 131]
+    ],
+    "labels": ["0", "1"],
+
+    "classification_report": {
+      "0": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 869.0
+      },
+      "1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 131.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1000.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1000.0
+      }
+    },
+    "best_params": {},
+    "roc_auc": 1.0
+  },
+  "fare_regression": {
+    "rmse": 12.109356196976352,
+    "mae": 8.782940085831603,
+    "r2": 0.9966130283802285,
+    "mean_actual_fare": 338.3632825,
+    "rmse_pct_of_mean": 3.5788032636124907
+  }
+}
